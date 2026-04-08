@@ -274,4 +274,3 @@ export function RitualFilter({ reflection, onApply }: RitualFilterProps) {
     </div>
   )
 }
-

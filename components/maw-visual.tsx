@@ -99,4 +99,3 @@ export function MawVisual({ size = 400 }: MawVisualProps) {
     </motion.div>
   )
 }
-

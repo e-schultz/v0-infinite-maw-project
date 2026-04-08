@@ -41,4 +41,3 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Failed to process chat" }, { status: 500 })
   }
 }
-

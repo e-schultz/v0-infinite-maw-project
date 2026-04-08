@@ -1,6 +1,5 @@
 import { NextResponse } from "next/server"
 import { generateText } from "ai"
-import { openai } from "@ai-sdk/openai"
 
 export async function POST(request: Request) {
   try {
@@ -66,7 +65,6 @@ export async function POST(request: Request) {
           `
           break
         default:
-          // Default fallback: echoCheck
           prompt = `
             Default fallback: basic reflection scaffold.
             Provide a simple reflection on the following text, offering a basic scaffold for further thought.
@@ -79,7 +77,7 @@ export async function POST(request: Request) {
     }
 
     const { text: processedText } = await generateText({
-      model: openai("gpt-4o"),
+      model: "openai/gpt-4o",
       prompt: prompt,
       temperature: 0.7,
       maxTokens: 1000,
@@ -91,4 +89,3 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Failed to process reflection" }, { status: 500 })
   }
 }
-

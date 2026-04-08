@@ -40,4 +40,3 @@ const TimelineBody = React.forwardRef<HTMLDivElement, React.HTMLAttributes<HTMLD
 TimelineBody.displayName = "TimelineBody"
 
 export { Timeline, TimelineItem, TimelineConnector, TimelineHeader, TimelineIcon, TimelineBody }
-

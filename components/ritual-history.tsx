@@ -166,4 +166,3 @@ export function RitualHistory({ history }: RitualHistoryProps) {
     </div>
   )
 }
-

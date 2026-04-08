@@ -16,4 +16,3 @@ export function formatDate(dateString: string): string {
     hour12: true,
   }).format(date)
 }
-

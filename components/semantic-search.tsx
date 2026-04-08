@@ -82,4 +82,3 @@ export function SemanticSearch({ onResults, onSearching }: SemanticSearchProps) 
     </div>
   )
 }
-

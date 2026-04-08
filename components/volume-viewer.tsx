@@ -145,4 +145,3 @@ export function VolumeViewer({ reflections }: VolumeViewerProps) {
     </div>
   )
 }
-

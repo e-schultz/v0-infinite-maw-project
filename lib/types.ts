@@ -26,4 +26,3 @@ export interface RitualHistoryEntry {
   afterText: string
   isManualEdit?: boolean
 }
-

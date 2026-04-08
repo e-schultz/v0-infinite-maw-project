@@ -61,4 +61,3 @@ export async function searchReflections(query: string, reflections: Reflection[]
     throw error
   }
 }
-

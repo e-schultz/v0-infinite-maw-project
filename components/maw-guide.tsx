@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button"
 import { Textarea } from "@/components/ui/textarea"
 import { Send, Bot, X, ChevronUp, ChevronDown } from "lucide-react"
 import { motion, AnimatePresence } from "framer-motion"
-import { useChat } from "ai/react"
+import { useChat } from "@ai-sdk/react"
 
 interface Message {
   role: "user" | "assistant"
@@ -127,4 +127,3 @@ export function MawGuide() {
     </motion.div>
   )
 }
-

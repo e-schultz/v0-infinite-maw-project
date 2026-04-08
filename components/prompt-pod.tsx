@@ -73,4 +73,3 @@ export function PromptPod({ onReflectionCreated }: PromptPodProps) {
     </motion.div>
   )
 }
-

@@ -9,4 +9,3 @@ interface MawStateProviderProps {
 export function MawStateProvider({ children }: MawStateProviderProps) {
   return children
 }
-

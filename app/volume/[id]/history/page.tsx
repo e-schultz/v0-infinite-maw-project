@@ -176,4 +176,3 @@ export default function RitualHistoryPage() {
     </div>
   )
 }
-
